@@ -1,0 +1,1 @@
+Pact: an agreement of some members to switch a task or a resource periodically based on a selection strategy.
