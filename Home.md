@@ -1,8 +1,6 @@
 # wyt! Wiki
 
-What to do:
-
-
+## What to do:
 1. Live the spec (prototyping: frontend and backend)
 1. Define the MVP
 1. Find the technology and the system architecture
@@ -13,4 +11,5 @@ What to do:
 1. Measure
 1. Learn
 
+## Done
 * User Story Mapping: done for the Most Simple Scenario
