@@ -1,0 +1,16 @@
+# wyt! Wiki
+
+What to do:
+
+
+1. Live the spec (prototyping: frontend and backend)
+1. Define the MVP
+1. Find the technology and the system architecture
+1. Setup the infrastructure
+1. Write acceptance tests
+1. Code and deploy
+1. Release it!
+1. Measure
+1. Learn
+
+* User Story Mapping: done for the Most Simple Scenario
