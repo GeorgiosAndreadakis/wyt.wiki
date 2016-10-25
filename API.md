@@ -2,6 +2,7 @@
 Resource pact:
 * GET /pact  - get the default pact
 * POST /pact  - sets changes to the pact
+
 A pact has the following attributes:
 * title
 * members
