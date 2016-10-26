@@ -6,8 +6,8 @@ Resource pact:
 A pact has the following attributes:
 * title: String
 * members: List<String>
-* selection strategy: String
-* confirmation strategy: String
+* selectionStrategy: String
+* confirmationStrategy: String
 
 Resource turn:
 * GET /turn - get the current turn
