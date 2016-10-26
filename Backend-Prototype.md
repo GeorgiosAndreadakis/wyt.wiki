@@ -1,3 +1,18 @@
+# Integration Server:
+
+http://pact.int.skysail.io/
+
+GET Pact Endpoint: http://pact.int.skysail.io/pact/v1?media=json
+
+# CI
+
+http://jenkins.twentyeleven.de/
+
+# Sonar
+
+http://sonar.twentyeleven.de
+
+
 Available at /dev/backend
 
 Unzip, start with "java -jar pact.jar".
