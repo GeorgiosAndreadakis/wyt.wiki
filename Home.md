@@ -1,7 +1,7 @@
 # wyt! Wiki
 
 ## What to do:
-1. Live the spec ([frontend](https://github.com/GeorgiosAndreadakis/wyt/wiki/Frontend) and [backend](https://github.com/GeorgiosAndreadakis/wyt/wiki/Backend))
+1. Live the spec ([frontend](https://github.com/GeorgiosAndreadakis/wyt/wiki/Frontend) and [backend](https://github.com/GeorgiosAndreadakis/wyt/wiki/Backend-Prototype))
 1. Define the MVP
 1. Find the technology and the system architecture
 1. Setup the infrastructure
