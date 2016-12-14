@@ -18,5 +18,5 @@ A turn has the following attributes:
 
 
 Resource **Confirmation**:
-* POST /confirmation
-e.g. POST http://wyt.skysail.io/pact/v1/confirmation with body 'Georgios'
+* POST /confirmations/
+e.g. POST http://wyt.skysail.io/pact/v1/confirmations/ with body 'Georgios'
