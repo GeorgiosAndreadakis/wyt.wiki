@@ -9,6 +9,7 @@ http://pact.int.skysail.io/
 @Get next turn    - http://pact.int.skysail.io/pact/v1/turn?media=json
 
 @Post confirmation - http://pact.int.skysail.io/pact/v1/confirmations/
+
 @Get confirmations - http://pact.int.skysail.io/pact/v1/confirmations?media=json
 
 # CI
