@@ -2,6 +2,16 @@
 
 http://pact.int.skysail.io/
 
+# Production Server:
+
+http://pact.skysail.io/
+
+# Download (Pact Server)
+
+http://downloads.skysail.io/skysail/products/pact/
+
+(extract zip and run)
+
 # current endpoints (without authentication):
 
 @Get default pact - http://pact.int.skysail.io/pact/v1/pact?media=json 
