@@ -10,7 +10,7 @@ http://pact.skysail.io/
 
 http://downloads.skysail.io/skysail/products/pact/
 
-(extract zip and run)
+(download **jar** and run)
 
 # current endpoints (without authentication):
 
