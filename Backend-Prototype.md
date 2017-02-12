@@ -4,13 +4,17 @@ http://pact.int.skysail.io/
 
 # Production Server:
 
-http://pact.skysail.io/
+http://pact.skysail.io/ (not active yet)
 
 # Download (Pact Server)
 
 http://downloads.skysail.io/skysail/products/pact/
 
 (download **jar** and run)
+
+# API (Swagger)
+
+http://swagger.skysail.io/?url=http://pact.int.skysail.io/pact/v1/_swagger?media=yaml
 
 # current endpoints (without authentication):
 
