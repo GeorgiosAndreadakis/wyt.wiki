@@ -10,7 +10,11 @@ http://pact.skysail.io/ (not active yet)
 
 http://downloads.skysail.io/skysail/products/pact/
 
-(download **jar** and run)
+(download standalone jar and run (java -jar skysail.pact.standalone.jar)
+
+Running pact the first time will create the default configuration (contained in the config folder,
+which is being created during startup); afterwards, the framework will shut itself down and can be
+rerun with the same command.
 
 # API (Swagger)
 
