@@ -1,3 +1,7 @@
+# Skysail Documentation (work in progress)
+
+https://evandor.gitbooks.io/skysail/content/
+
 # Integration Server:
 
 http://pact.int.skysail.io/
