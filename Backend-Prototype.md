@@ -22,7 +22,7 @@ rerun with the same command.
 
 # API (Swagger)
 
-http://swagger.skysail.io/?url=http://pact.int.skysail.io/pact/v1/_swagger?media=yaml
+http://swagger.skysail.io/?url=http://pact.int.skysail.io/_doc/swagger/2.0/api/pact/v1
 
 # current endpoints (without authentication):
 
