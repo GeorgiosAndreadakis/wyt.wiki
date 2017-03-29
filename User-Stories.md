@@ -6,12 +6,17 @@
 **I want to** see the current turn  
 **so that** I could tell whose turn it is   
 
-## Confirm the Turn
+## User Story - Confirm the Turn
 
 **As a** member of the pact  
 **I want to** confirm my current turn  
 **so that** the next turn starts 
 
+### Acceptance Tests
+
+**Given** the current turn identifies Carsten as the poo guy  
+**When** Carsten confirms his turn by pushing the confirm button  
+**Then** Georgios is fucked up  
 
 ***
 
