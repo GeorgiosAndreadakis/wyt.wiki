@@ -1,3 +1,9 @@
+# Show my pacts
+
+**As a** user of the application  
+**I want to** see the current pacts  
+**so that** I could choose from them   
+
 # Show the Current Turn
 
 **As a** member of the pact  
