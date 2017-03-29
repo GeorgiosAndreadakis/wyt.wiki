@@ -14,7 +14,7 @@
 
 ### Acceptance Tests
 
-**Given** the current turn identifies Carsten as the poo guy  
+**Given** the current turn identifies Carsten as the poor guy  
 **When** Carsten confirms his turn by pushing the confirm button  
 **Then** Georgios is fucked up  
 
