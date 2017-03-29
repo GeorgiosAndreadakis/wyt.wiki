@@ -9,8 +9,8 @@
 ### Acceptance Tests
 
 **Given** the current turn identifies Carsten as the poor guy  
-**When** Georgios opens the turn page
-**Then** the confirm button is disabled
+**When** Georgios opens the turn page  
+**Then** the confirm button is disabled  
 
 
 ## User Story - Confirm the Turn
