@@ -1,10 +1,17 @@
 # Most Simple Scenario
 
-## Show the Current Turn
+## User Story - Show the Current Turn
 
 **As a** member of the pact  
 **I want to** see the current turn  
 **so that** I could tell whose turn it is   
+
+### Acceptance Tests
+
+**Given** the current turn identifies Carsten as the poor guy  
+**When** Georgios opens the turn page
+**Then** the confirm button is disabled
+
 
 ## User Story - Confirm the Turn
 
