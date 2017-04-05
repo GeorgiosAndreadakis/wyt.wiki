@@ -34,6 +34,10 @@ cp generated/distributions/executable/pact.local.jar .
 
 java -jar pact.local.jar 
 
+Remote debugging:
+
+java -Xdebug -Xnoagent -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=4242 -jar pact.local.jar
+
 # API (Swagger)
 
 http://swagger.skysail.io/?url=http://pact.int.skysail.io/_doc/swagger/2.0/api/pact/v1
