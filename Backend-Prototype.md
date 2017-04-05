@@ -24,9 +24,11 @@ rerun with the same command.
 
 git clone https://github.com/evandor/skysail
 
-./gradle build
+./gradlew build
 
 ./gradlew skysail.product.pact:export.pact.local
+
+cd skysail.product.pact
 
 cp generated/distributions/executable/pact.local.jar .
 
