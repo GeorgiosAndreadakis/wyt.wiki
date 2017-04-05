@@ -24,7 +24,7 @@ rerun with the same command.
 
 git clone https://github.com/evandor/skysail
 
-./gradlew build
+./gradlew build or ./gradlew build -x test
 
 ./gradlew skysail.product.pact:export.pact.local
 
