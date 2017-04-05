@@ -20,6 +20,18 @@ Running pact the first time will create the default configuration (contained in 
 which is being created during startup); afterwards, the framework will shut itself down and can be
 rerun with the same command.
 
+# Local installation
+
+git clone https://github.com/evandor/skysail
+
+./gradle build
+
+./gradlew skysail.product.pact:export.pact.local
+
+cp generated/distributions/executable/pact.local.jar .
+
+java -jar pact.local.jar 
+
 # API (Swagger)
 
 http://swagger.skysail.io/?url=http://pact.int.skysail.io/_doc/swagger/2.0/api/pact/v1
